@@ -4,6 +4,8 @@ TokenShrink is a privacy-first, local web application designed to convert PDFs a
 
 When feeding large documents to AI models (like ChatGPT, Claude, or local LLMs), raw PDFs often waste context window limits and rack up high token costs. This tool extracts the content while preserving headings, lists, and structure—creating highly optimized, token-efficient plain text.
 
+![TokenShrink Preview](assets/preview.png)
+
 ## Key Features
 - **AI-Optimized Output:** Drastically reduces token usage while maintaining document context and structure.
 - **100% Local & Private:** No cloud uploads. All processing happens locally on your machine via a lightweight Python backend.
