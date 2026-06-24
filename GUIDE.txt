@@ -1,0 +1,13 @@
+To run the application
+
+1. Navigate to the backend folder:
+   cd C:\example\backend
+
+2. Activate the virtual environment:
+   .\venv\Scripts\activate
+
+3. Start the FastAPI server:
+   uvicorn main:app --port 8000
+
+4. Open the frontend index file:
+   Double-click the `frontend/index.html` file to open it in your browser and start converting!
