@@ -1,4 +1,6 @@
 fastapi
 uvicorn
 python-multipart
-markitdown[all]
+pymupdf4llm
+markitdown[docx,pptx,xlsx,pdf]
+tiktoken

@@ -1,9 +1,13 @@
-# Virtual environment
+# Virtual environments
+.venv/
+venv/
 backend/venv/
+backend/.venv/
 
 # Python cache
 __pycache__/
 *.pyc
+.pytest_cache/
 
 # Temporary files created by the app
 temp_*

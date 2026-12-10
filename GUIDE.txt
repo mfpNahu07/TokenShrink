@@ -1,13 +1,12 @@
-To run the application
+To run TokenShrink locally:
 
-1. Navigate to the backend folder:
-   cd C:\example\backend
+1. Open a terminal in the project root folder (TokenShrink).
 
 2. Activate the virtual environment:
-   .\venv\Scripts\activate
+   .\.venv\Scripts\Activate.ps1
 
 3. Start the FastAPI server:
-   uvicorn main:app --port 8000
+   uvicorn backend.main:app --port 8000
 
-4. Open the frontend index file:
-   Double-click the `frontend/index.html` file to open it in your browser and start converting!
+4. Open http://127.0.0.1:8000 in your browser and drag-and-drop your document!
+   (You can also open frontend/index.html directly while the server is running.)
